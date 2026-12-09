@@ -1,0 +1,109 @@
+[
+  {
+    "answer_keywords": [
+      "forgot password",
+      "reset link",
+      "24 hours"
+    ],
+    "expected_doc_id": "kb01",
+    "question": "How do I reset my password?"
+  },
+  {
+    "answer_keywords": [
+      "verification link",
+      "settings"
+    ],
+    "expected_doc_id": "kb02",
+    "question": "I want to change the email address on my account"
+  },
+  {
+    "answer_keywords": [
+      "billing period",
+      "pdf",
+      "invoices"
+    ],
+    "expected_doc_id": "kb03",
+    "question": "What is on my invoice and where do I download it?"
+  },
+  {
+    "answer_keywords": [
+      "30 days",
+      "invoice number",
+      "5 to 10 business days"
+    ],
+    "expected_doc_id": "kb04",
+    "question": "How can I get a refund for a charge I did not use?"
+  },
+  {
+    "answer_keywords": [
+      "card",
+      "billing address",
+      "bank"
+    ],
+    "expected_doc_id": "kb05",
+    "question": "My payment failed, what should I check?"
+  },
+  {
+    "answer_keywords": [
+      "update",
+      "clear the app cache",
+      "reinstall"
+    ],
+    "expected_doc_id": "kb06",
+    "question": "The app crashes every time I open it"
+  },
+  {
+    "answer_keywords": [
+      "connection",
+      "cache",
+      "update"
+    ],
+    "expected_doc_id": "kb07",
+    "question": "Why is the app loading so slowly?"
+  },
+  {
+    "answer_keywords": [
+      "csv",
+      "download link",
+      "date range"
+    ],
+    "expected_doc_id": "kb08",
+    "question": "How do I export my data as a CSV?"
+  },
+  {
+    "answer_keywords": [
+      "invitation email",
+      "admin",
+      "settings"
+    ],
+    "expected_doc_id": "kb09",
+    "question": "How do I add someone to my workspace team?"
+  },
+  {
+    "answer_keywords": [
+      "30-day grace period",
+      "cancel",
+      "settings"
+    ],
+    "expected_doc_id": "kb10",
+    "question": "How do I close my account?"
+  },
+  {
+    "answer_keywords": [
+      "authenticator app",
+      "backup codes",
+      "security"
+    ],
+    "expected_doc_id": "kb11",
+    "question": "How do I turn on two-factor authentication?"
+  },
+  {
+    "answer_keywords": [
+      "pro-rata",
+      "billing period",
+      "upgrade"
+    ],
+    "expected_doc_id": "kb12",
+    "question": "What happens when I change my plan?"
+  }
+]

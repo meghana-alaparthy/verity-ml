@@ -1,0 +1,62 @@
+[
+  {
+    "id": "kb01",
+    "text": "To reset your password, go to the sign-in page and click Forgot password. Enter the email address on your account and we will send you a reset link. The link expires after 24 hours. If you do not receive the email, check your spam folder.",
+    "title": "Resetting your password"
+  },
+  {
+    "id": "kb02",
+    "text": "You can change the email address on your account from Settings, then Profile. Enter the new address and confirm it by clicking the verification link we send you. Your old address stays active until the new one is verified.",
+    "title": "Updating your email address"
+  },
+  {
+    "id": "kb03",
+    "text": "Your invoice lists every charge for the billing period, including your plan fee, any add-ons, and applicable taxes. The due date and the payment method used are shown at the top. Download a PDF copy from Billing, then Invoices.",
+    "title": "Understanding your invoice"
+  },
+  {
+    "id": "kb04",
+    "text": "Refunds are available within 30 days of a charge if the service was not used. To request one, contact support with your invoice number and the reason for the refund. Approved refunds are returned to the original payment method within 5 to 10 business days.",
+    "title": "Requesting a refund"
+  },
+  {
+    "id": "kb05",
+    "text": "If a payment fails, first check that your card has not expired and that the billing address matches the one your bank has on file. Then try the payment again from Billing, then Payment method. If it still fails, contact your bank.",
+    "title": "Fixing a failed payment"
+  },
+  {
+    "id": "kb06",
+    "text": "If the app crashes when you open it, update to the latest version first. If the crash continues, clear the app cache from your device settings and restart the app. As a last step, uninstall and reinstall the app \u2014 your data is stored in your account, not on the device.",
+    "title": "App crashing on start"
+  },
+  {
+    "id": "kb07",
+    "text": "Slow loading is usually caused by a weak connection or an out-of-date app version. Try switching networks, then update the app. If pages still time out, clear the cache and try again. Large exports can take a few minutes to finish.",
+    "title": "Slow loading and time-outs"
+  },
+  {
+    "id": "kb08",
+    "text": "You can export your data as a CSV file from Settings, then Data export. Choose a date range and a file format, then click Export. We will email you a download link when the file is ready. Exports include records only, not account settings.",
+    "title": "Exporting your data"
+  },
+  {
+    "id": "kb09",
+    "text": "Workspace admins can add team members from Settings, then Team. Enter the person's email address and choose a role: admin or member. The new member receives an invitation email and must accept it before they can sign in.",
+    "title": "Adding a team member"
+  },
+  {
+    "id": "kb10",
+    "text": "To close your account, go to Settings, then Account, and choose Close account. This permanently deletes your data after a 30-day grace period. Cancel any active subscription first, otherwise billing continues until the end of the period.",
+    "title": "Closing your account"
+  },
+  {
+    "id": "kb11",
+    "text": "Two-factor authentication adds a second step to signing in. Turn it on from Settings, then Security. You can use an authenticator app or SMS codes. Keep your backup codes somewhere safe \u2014 you will need them if you lose access to your phone.",
+    "title": "Two-factor authentication"
+  },
+  {
+    "id": "kb12",
+    "text": "You can upgrade or downgrade your plan from Billing, then Plan. Upgrades take effect immediately and are charged pro-rata. Downgrades take effect at the end of the current billing period, and the lower price applies from the next invoice.",
+    "title": "Changing your plan"
+  }
+]
